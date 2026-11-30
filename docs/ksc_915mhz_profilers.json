@@ -1,40 +1,40 @@
 {
-  "generated_utc": "2026-11-29T22:52:41.224589+00:00",
-  "rows_parsed": 1010,
+  "generated_utc": "2026-11-30T03:47:59.570145+00:00",
+  "rows_parsed": 606,
   "source": "NASA KSC Spaceport Weather Archive (fallback)",
-  "api_fallback_reason": "RWP0001: API profile 2026-11-10T18:30:00+00:00 is not current (age 27623 min)",
+  "api_fallback_reason": "RWP0001: API profile 2026-11-10T18:30:00+00:00 is not current (age 27918 min)",
   "profiles": [
     {
       "site": "RWP0002",
       "name": "False Cape",
-      "observation_utc": "2026-11-29T22:00:00+00:00",
-      "age_minutes": 52,
+      "observation_utc": "2026-11-30T02:30:00+00:00",
+      "age_minutes": 77,
       "rows_in_profile": 50,
-      "valid_wind_levels": 49
+      "valid_wind_levels": 50
     },
     {
       "site": "RWP0003",
       "name": "Merritt Island",
-      "observation_utc": "2026-11-29T22:00:00+00:00",
-      "age_minutes": 52,
-      "rows_in_profile": 51,
-      "valid_wind_levels": 51
-    },
-    {
-      "site": "RWP0004",
-      "name": "Mosquito Lagoon",
-      "observation_utc": "2026-11-29T22:00:00+00:00",
-      "age_minutes": 52,
+      "observation_utc": "2026-11-30T02:30:00+00:00",
+      "age_minutes": 77,
       "rows_in_profile": 51,
       "valid_wind_levels": 49
     },
     {
+      "site": "RWP0004",
+      "name": "Mosquito Lagoon",
+      "observation_utc": "2026-11-30T02:30:00+00:00",
+      "age_minutes": 77,
+      "rows_in_profile": 51,
+      "valid_wind_levels": 51
+    },
+    {
       "site": "RWP0005",
       "name": "Ti-Co / Space Coast Regional Airport",
-      "observation_utc": "2026-11-29T22:00:00+00:00",
-      "age_minutes": 52,
+      "observation_utc": "2026-11-30T02:30:00+00:00",
+      "age_minutes": 77,
       "rows_in_profile": 50,
-      "valid_wind_levels": 48
+      "valid_wind_levels": 50
     }
   ]
 }
